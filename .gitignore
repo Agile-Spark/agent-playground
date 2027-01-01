@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local environment variables
+.env
+.env.local
+
+# LangGraph checkpointer lab databases
+/db/
